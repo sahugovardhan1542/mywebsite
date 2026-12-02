@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Govardhan Sahu Portfolio</title>
+
+    <style>
+        body {
+            background: lightblue;
+            font-family: Arial;
+            text-align: center;
+            margin: 0;
+            transition: 0.5s;
+        }
+
+        nav {
+            background: #222;
+            padding: 18px;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .card {
+            background: white;
+            color: black;
+            padding: 30px;
+            margin: 25px auto;
+            width: 75%;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #777;
+        }
+
+        button {
+            padding: 12px 20px;
+            background: green;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .dark {
+            background: #222;
+            color: white;
+        }
+
+        .dark .card {
+            background: #444;
+            color: white;
+        }
+
+        section {
+            scroll-margin-top: 75px;
+        }
+        @media screen and (max-width: 600px) {
+
+    .card {
+        width: 85%;
+        padding: 15px;
+        margin: 15px auto;
+    }
+
+    nav {
+        padding: 12px 5px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid green;
+    box-shadow: 0 0 15px gray;
+    #contact a {
+    display: inline-block;
+    background-color: #222;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+#contact a:hover {
+    background-color: green;
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+}
+footer {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+footer h3 {
+    color: yellow;
+    font-size: 22px;
+}
+.card {
+    animation: slideUp 1s ease;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+#contact input,
+#contact textarea {
+    width: 80%;
+    padding: 12px;
+    margin: 5px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#contact textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+#contact form button {
+    background: green;
+    padding: 12px 25px;
+    font-size: 16px;
+}
+
+#contact form button:hover {
+    background: darkgreen;
+}
+#topBtn {
+    background-color: #222;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    margin: 20px;
+    font-size: 16px;
+}
+
+#topBtn:hover {
+    background-color: green;
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="card">
+    <h1>Welcome to My Website</h1>
+    <h2>Govardhan Sahu</h2>
+    <p>I am a BCA Student.</p>
+    <button onclick="changeMode()">Dark / Light Mode</button>
+</section>
+
+<section id="about" class="card">
+    <h2>About Me</h2>
+    <p>My name is Govardhan Sahu.</p>
+    <p>I am learning Web Development.</p>
+</section>
+
+<section id="skills" class="card">
+    <h2>My Skills</h2>
+    <p>HTML</p>
+    <p>CSS</p>
+    <p>JavaScript</p>
+</section>
+
+<section id="contact" class="card">
+    <h2>Contact Me</h2>
+    <p>Welcome to my Portfolio Website.</p>
+<h3>Follow Me</h3>
+
+<a href="https://www.instagram.com/" target="_blank">Instagram</a>
+
+<br><br>
+
+<a href="https://github.com/" target="_blank">GitHub</a>
+
+<br><br>
+
+<a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+<h3>Send Me a Message</h3>
+
+<form onsubmit="sendMessage(event)">
+
+    <input type="text" placeholder="Enter Your Name" required>
+
+    <br><br>
+
+    <input type="email" placeholder="Enter Your Email" required>
+
+    <br><br>
+
+    <textarea placeholder="Write Your Message" required></textarea>
+
+    <br><br>
+
+    <button type="submit">Send Message</button>
+
+</form>
+</section>
+
+<script>
+    function changeMode() {
+        document.body.classList.toggle("dark");
+    }
+    function sendMessage(event) {
+    event.preventDefault();
+
+    alert("Thank You! Your Message has been received.");
+
+    event.target.reset();
+}
+</script>
+<footer>
+    <h3>Govardhan Sahu</h3>
+    <p>My Personal Portfolio Website</p>
+    <p>© 2026 All Rights Reserved</p>
+</footer>
+<button onclick="goTop()" id="topBtn">
+    ↑ Back to Top
+</button>
+
+<script>
+function goTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+</script>
+</body>
+</html>
